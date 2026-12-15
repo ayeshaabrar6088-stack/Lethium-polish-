@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lethium Polish — Luxury Shoe & Furniture Care</title>
+  <meta name="description" content="Lethium Polish. Artisanal shoe polish and furniture care formulations. Restore, protect and elevate your finest leather and wood.">
+  <meta name="keywords" content="luxury shoe polish, premium furniture polish, leather care, wood polish, artisan shoe shine, leather conditioner, furniture restoration">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+
+  <style>
+    /* ============ RESET ============ */
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+    :root{
+      --ink:#0e0e0e;
+      --ink-2:#161616;
+      --ink-3:#1f1f1f;
+      --gold:#c8a54d;
+      --gold-2:#e2c878;
+      --gold-3:#8a6f2e;
+      --bone:#f6f2ea;
+      --bone-2:#ece5d8;
+      --muted:#8a8378;
+      --line:rgba(200,165,77,.18);
+      --ease:cubic-bezier(.22,1,.36,1);
+    }
+
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+
+    body{
+      font-family:'Inter',system-ui,sans-serif;
+      background:var(--bone);
+      color:var(--ink);
+      line-height:1.65;
+      overflow-x:hidden;
+    }
+
+    h1,h2,h3,h4,.serif{
+      font-family:'Cormorant Garamond',serif;
+      font-weight:500;
+      letter-spacing:-.01em;
+      line-height:1.1;
+    }
+
+    .container{max-width:1240px;margin:0 auto;padding:0 28px}
+
+    .eyebrow{
+      font-family:'Inter',sans-serif;
+      font-size:.7rem;
+      font-weight:600;
+      letter-spacing:.28em;
+      text-transform:uppercase;
+      color:var(--gold-3);
+      display:inline-block;
+      margin-bottom:20px;
+    }
+
+    .gold{color:var(--gold)}
+
+    /* ============ HEADER ============ */
+    header{
+      position:fixed;top:0;left:0;right:0;z-index:1000;
+      padding:22px 0;
+      transition:all .5s var(--ease);
+      background:transparent;
+    }
+    header.scrolled{
+      background:rgba(14,14,14,.88);
+      backdrop-filter:blur(20px);
+      -webkit-backdrop-filter:blur(20px);
+      padding:14px 0;
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+
+    nav{display:flex;justify-content:space-between;align-items:center}
+
+    .logo{
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.7rem;font-weight:600;
+      color:var(--bone);
+      text-decoration:none;
+      letter-spacing:.02em;
+      transition:color .4s var(--ease);
+    }
+    header.scrolled .logo{color:var(--bone)}
+    .logo em{color:var(--gold);font-style:normal}
+
+    .nav-links{display:flex;gap:38px;list-style:none}
+    .nav-links a{
+      color:var(--bone);
+      text-decoration:none;
+      font-size:.82rem;
+      font-weight:400;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      position:relative;
+      padding-bottom:4px;
+      transition:color .3s var(--ease);
+    }
+    .nav-links a::after{
+      content:'';position:absolute;left:0;bottom:0;
+      width:0;height:1px;background:var(--gold);
+      transition:width .4s var(--ease);
+    }
+    .nav-links a:hover{color:var(--gold)}
+    .nav-links a:hover::after{width:100%}
+
+    .nav-cta{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:11px 22px;
+      border:1px solid var(--gold);
+      border-radius:2px;
+      color:var(--gold);
+      font-size:.75rem;font-weight:500;
+      letter-spacing:.14em;text-transform:uppercase;
+      text-decoration:none;
+      transition:all .4s var(--ease);
+    }
+    .nav-cta:hover{background:var(--gold);color:var(--ink)}
+
+    .mobile-toggle{
+      display:none;background:none;border:none;
+      color:var(--bone);font-size:1.5rem;cursor:pointer;
+    }
+
+    /* ============ HERO ============ */
+    .hero{
+      min-height:100vh;
+      background:var(--ink);
+      color:var(--bone);
+      display:flex;align-items:center;
+      position:relative;
+      overflow:hidden;
+      padding:120px 0 80px;
+    }
+
+    .hero::before{
+      content:'';position:absolute;inset:0;
+      background:
+        radial-gradient(ellipse 60% 50% at 75% 40%, rgba(200,165,77,.10), transparent 70%),
+        radial-gradient(ellipse 40% 40% at 15% 80%, rgba(200,165,77,.06), transparent 70%);
+      pointer-events:none;
+    }
+
+    .hero::after{
+      content:'';position:absolute;inset:0;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='1' height='1' fill='%23ffffff' fill-opacity='0.02'/%3E%3C/svg%3E");
+      pointer-events:none;
+    }
+
+    .hero-inner{
+      display:grid;grid-template-columns:1.15fr .85fr;
+      gap:80px;align-items:center;
+      position:relative;z-index:2;
+    }
+
+    .hero h1{
+      font-size:clamp(3rem,7vw,6rem);
+      font-weight:400;
+      line-height:.98;
+      margin-bottom:32px;
+      color:var(--bone);
+    }
+    .hero h1 em{
+      font-style:italic;
+      color:var(--gold);
+      font-weight:300;
+    }
+
+    .hero-lead{
+      font-size:1.05rem;
+      color:rgba(246,242,234,.65);
+      max-width:440px;
+      margin-bottom:44px;
+      font-weight:300;
+      line-height:1.7;
+    }
+
+    .hero .eyebrow{color:var(--gold-2)}
+
+    .btn-group{display:flex;gap:16px;flex-wrap:wrap}
+
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      gap:10px;
+      padding:16px 34px;
+      font-family:'Inter',sans-serif;
+      font-size:.78rem;font-weight:500;
+      letter-spacing:.14em;text-transform:uppercase;
+      text-decoration:none;cursor:pointer;
+      border:none;border-radius:2px;
+      transition:all .45s var(--ease);
+      position:relative;overflow:hidden;
+    }
+
+    .btn-gold{background:var(--gold);color:var(--ink)}
+    .btn-gold:hover{background:var(--gold-2);transform:translateY(-2px);box-shadow:0 14px 40px rgba(200,165,77,.35)}
+
+    .btn-ghost{
+      background:transparent;color:var(--bone);
+      border:1px solid rgba(246,242,234,.25);
+    }
+    .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+    /* Hero product card */
+    .hero-visual{position:relative}
+
+    .showcase{
+      position:relative;
+      aspect-ratio:4/5;
+      border-radius:4px;
+      background:
+        linear-gradient(160deg, #1a1a1a 0%, #0a0a0a 100%);
+      border:1px solid rgba(200,165,77,.15);
+      overflow:hidden;
+      display:flex;flex-direction:column;justify-content:flex-end;
+      padding:44px;
+      box-shadow:0 40px 100px rgba(0,0,0,.5);
+    }
+
+    .showcase::before{
+      content:'';position:absolute;inset:0;
+      background:radial-gradient(circle at 50% 35%, rgba(200,165,77,.18), transparent 60%);
+    }
+
+    .showcase-orb{
+      position:absolute;top:50%;left:50%;
+      transform:translate(-50%,-55%);
+      width:65%;aspect-ratio:1;
+      border-radius:50%;
+      background:
+        radial-gradient(circle at 35% 30%, #3a2f18 0%, #c8a54d 30%, #8a6f2e 65%, #1a1408 100%);
+      box-shadow:
+        inset 0 0 60px rgba(0,0,0,.5),
+        0 30px 80px rgba(200,165,77,.25);
+      display:flex;align-items:center;justify-content:center;
+      font-size:5rem;
+      filter:drop-shadow(0 0 40px rgba(200,165,77,.3));
+    }
+
+    .showcase-info{position:relative;z-index:2}
+    .showcase-info .eyebrow{color:var(--gold-2);margin-bottom:8px}
+    .showcase-info h3{
+      font-size:1.9rem;color:var(--bone);font-weight:400;margin-bottom:6px;
+    }
+    .showcase-info .price{
+      font-family:'Cormorant Garamond',serif;
+      font-size:2.2rem;color:var(--gold);font-weight:500;
+    }
+
+    /* ============ MARQUEE ============ */
+    .marquee{
+      background:var(--gold);
+      color:var(--ink);
+      padding:18px 0;
+      overflow:hidden;
+      white-space:nowrap;
+    }
+    .marquee-track{
+      display:inline-block;
+      animation:scroll 30s linear infinite;
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.15rem;
+      font-weight:500;
+      letter-spacing:.15em;
+      text-transform:uppercase;
+    }
+    .marquee-track span{margin:0 32px;opacity:.85}
+    @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* ============ SECTIONS ============ */
+    section{padding:130px 0}
+
+    .section-head{max-width:640px;margin-bottom:70px}
+    .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+    .section-head h2{
+      font-size:clamp(2.4rem,4.5vw,3.6rem);
+      font-weight:400;
+      margin-bottom:18px;
+      line-height:1.05;
+    }
+    .section-head p{
+      color:var(--muted);
+      font-size:1rem;
+      font-weight:300;
+      line-height:1.7;
+    }
+
+    /* ============ PRODUCTS ============ */
+    .products-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:2px;
+      background:var(--line);
+      border:1px solid var(--line);
+    }
+
+    .product{
+      background:var(--bone);
+      padding:48px 34px;
+      position:relative;
+      transition:all .5s var(--ease);
+      cursor:pointer;
+      display:flex;flex-direction:column;
+    }
+
+    .product::before{
+      content:'';position:absolute;left:0;top:0;
+      width:100%;height:3px;
+      background:linear-gradient(90deg,var(--gold),var(--gold-2));
+      transform:scaleX(0);transform-origin:left;
+      transition:transform .5s var(--ease);
+    }
+    .product:hover::before{transform:scaleX(1)}
+    .product:hover{background:#fff;transform:translateY(-4px);z-index:2;box-shadow:0 30px 60px rgba(0,0,0,.08)}
+
+    .product-num{
+      font-family:'Cormorant Garamond',serif;
+      font-size:.95rem;
+      color:var(--gold-3);
+      letter-spacing:.1em;
+      margin-bottom:24px;
+    }
+
+    .product-icon{
+      font-size:3.2rem;margin-bottom:24px;
+      filter:grayscale(.15);
+      transition:transform .5s var(--ease);
+    }
+    .product:hover .product-icon{transform:scale(1.08) translateY(-4px)}
+
+    .product h3{
+      font-size:1.5rem;font-weight:500;margin-bottom:12px;
+    }
+    .product p{
+      color:var(--muted);font-size:.88rem;font-weight:300;
+      line-height:1.65;margin-bottom:24px;flex:1;
+    }
+    .product-price{
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.9rem;color:var(--ink);font-weight:500;
+      margin-bottom:24px;
+    }
+
+    .product-order{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:.72rem;font-weight:600;
+      letter-spacing:.16em;text-transform:uppercase;
+      color:var(--ink);
+      background:none;border:none;
+      cursor:pointer;padding:0;
+      transition:color .3s var(--ease);
+      font-family:'Inter',sans-serif;
+    }
+    .product-order:hover{color:var(--gold-3)}
+    .product-order .arrow{transition:transform .3s var(--ease)}
+    .product-order:hover .arrow{transform:translateX(6px)}
+
+    /* ============ PHILOSOPHY ============ */
+    .philosophy{
+      background:var(--ink);
+      color:var(--bone);
+      position:relative;overflow:hidden;
+    }
+    .philosophy::before{
+      content:'';position:absolute;top:-50%;right:-20%;
+      width:80%;height:200%;
+      background:radial-gradient(circle,rgba(200,165,77,.08),transparent 60%);
+      pointer-events:none;
+    }
+    .philosophy .section-head h2{color:var(--bone)}
+    .philosophy .section-head p{color:rgba(246,242,234,.55)}
+
+    .features-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:1px;
+      background:rgba(200,165,77,.12);
+      border:1px solid rgba(200,165,77,.12);
+      position:relative;z-index:2;
+    }
+    .feature{
+      background:var(--ink);
+      padding:44px 32px;
+      transition:all .5s var(--ease);
+    }
+    .feature:hover{background:var(--ink-2)}
+    .feature-num{
+      font-family:'Cormorant Garamond',serif;
+      font-size:.85rem;color:var(--gold);
+      letter-spacing:.15em;margin-bottom:20px;
+    }
+    .feature h3{
+      font-size:1.3rem;color:var(--gold-2);
+      font-weight:500;margin-bottom:12px;
+    }
+    .feature p{
+      color:rgba(246,242,234,.5);
+      font-size:.85rem;font-weight:300;line-height:1.7;
+    }
+
+    /* ============ TESTIMONIALS ============ */
+    .testimonials{background:var(--bone-2)}
+    .testimonials-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:28px;
+    }
+    .testimonial{
+      background:var(--bone);
+      padding:44px 36px;
+      border-radius:2px;
+      border-left:2px solid var(--gold);
+      transition:all .5s var(--ease);
+    }
+    .testimonial:hover{
+      transform:translateY(-6px);
+      box-shadow:0 30px 60px rgba(0,0,0,.08);
+    }
+    .stars{
+      color:var(--gold);
+      font-size:.95rem;
+      letter-spacing:4px;
+      margin-bottom:22px;
+    }
+    .testimonial p{
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.25rem;
+      font-style:italic;
+      color:var(--ink);
+      line-height:1.5;
+      margin-bottom:26px;
+    }
+    .author{
+      font-size:.78rem;font-weight:600;
+      letter-spacing:.14em;text-transform:uppercase;
+      color:var(--ink);
+    }
+    .author span{
+      display:block;margin-top:4px;
+      font-weight:400;color:var(--muted);
+      letter-spacing:.05em;text-transform:none;
+      font-size:.8rem;
+    }
+
+    /* ============ CTA ============ */
+    .cta-section{padding:0}
+    .cta-box{
+      background:linear-gradient(135deg,var(--ink) 0%,var(--ink-3) 100%);
+      padding:90px 60px;
+      text-align:center;
+      position:relative;overflow:hidden;
+      border:1px solid rgba(200,165,77,.15);
+    }
+    .cta-box::before{
+      content:'';position:absolute;top:-50%;left:50%;
+      transform:translateX(-50%);
+      width:70%;height:200%;
+      background:radial-gradient(circle,rgba(200,165,77,.12),transparent 60%);
+      pointer-events:none;
+    }
+    .cta-box h2{
+      color:var(--bone);
+      font-size:clamp(2.2rem,4vw,3.2rem);
+      font-weight:400;margin-bottom:18px;
+      position:relative;z-index:2;
+    }
+    .cta-box h2 em{font-style:italic;color:var(--gold)}
+    .cta-box p{
+      color:rgba(246,242,234,.6);
+      max-width:480px;margin:0 auto 36px;
+      font-weight:300;position:relative;z-index:2;
+    }
+    .cta-box .btn{position:relative;z-index:2}
+
+    /* ============ FOOTER ============ */
+    footer{
+      background:var(--ink);
+      color:rgba(246,242,234,.5);
+      padding:80px 0 32px;
+    }
+    .footer-grid{
+      display:grid;
+      grid-template-columns:2fr 1fr 1fr 1fr;
+      gap:48px;
+      padding-bottom:60px;
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .footer-brand h3{
+      font-family:'Cormorant Garamond',serif;
+      font-size:1.8rem;color:var(--bone);
+      margin-bottom:16px;font-weight:600;
+    }
+    .footer-brand p{
+      font-size:.85rem;font-weight:300;line-height:1.8;
+      max-width:280px;
+    }
+    .footer-col h4{
+      font-family:'Inter',sans-serif;
+      font-size:.72rem;font-weight:600;
+      letter-spacing:.18em;text-transform:uppercase;
+      color:var(--gold-2);margin-bottom:20px;
+    }
+    .footer-col ul{list-style:none}
+    .footer-col li{margin-bottom:12px}
+    .footer-col a{
+      color:rgba(246,242,234,.5);
+      text-decoration:none;font-size:.85rem;
+      font-weight:300;transition:color .3s var(--ease);
+    }
+    .footer-col a:hover{color:var(--gold)}
+
+    .footer-bottom{
+      padding-top:32px;
+      display:flex;justify-content:space-between;
+      align-items:center;flex-wrap:wrap;gap:12px;
+      font-size:.78rem;font-weight:300;
+    }
+
+    /* ============ WHATSAPP ============ */
+    .whatsapp-float{
+      position:fixed;bottom:32px;right:32px;
+      z-index:9999;
+      width:58px;height:58px;
+      background:#25D366;
+      border-radius:50%;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 8px 30px rgba(37,211,102,.45);
+      cursor:pointer;border:none;
+      transition:all .4s var(--ease);
+    }
+    .whatsapp-float:hover{
+      transform:scale(1.08);
+      box-shadow:0 10px 40px rgba(37,211,102,.6);
+    }
+    .whatsapp-float svg{width:30px;height:30px;fill:#fff}
+    .whatsapp-float::after{
+      content:'';position:absolute;inset:-4px;
+      border-radius:50%;
+      border:1px solid rgba(37,211,102,.4);
+      animation:pulse 2.2s infinite;
+    }
+    @keyframes pulse{
+      0%{transform:scale(1);opacity:.8}
+      100%{transform:scale(1.5);opacity:0}
+    }
+
+    /* ============ REVEAL ============ */
+    .reveal{
+      opacity:0;transform:translateY(40px);
+      transition:opacity .9s var(--ease),transform .9s var(--ease);
+    }
+    .reveal.in{opacity:1;transform:translateY(0)}
+
+    /* ============ RESPONSIVE ============ */
+    @media(max-width:980px){
+      .hero-inner{grid-template-columns:1fr;gap:60px;text-align:center}
+      .hero-lead{margin:0 auto 44px}
+      .btn-group{justify-content:center}
+      .showcase{max-width:420px;margin:0 auto}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:40px}
+      .nav-cta{display:none}
+    }
+    @media(max-width:760px){
+      .nav-links{
+        display:none;position:absolute;top:100%;left:0;right:0;
+        background:var(--ink);
+        flex-direction:column;gap:0;
+        padding:12px 0;
+        border-top:1px solid rgba(255,255,255,.06);
+      }
+      .nav-links.open{display:flex}
+      .nav-links li{padding:14px 28px}
+      .mobile-toggle{display:block}
+      section{padding:90px 0}
+      .cta-box{padding:60px 28px}
+      .footer-grid{grid-template-columns:1fr;gap:36px}
+    }
+    @media(max-width:480px){
+      .whatsapp-float{width:52px;height:52px;bottom:20px;right:20px}
+      .whatsapp-float svg{width:26px;height:26px}
+      .container{padding:0 20px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="header">
+    <nav class="container">
+      <a href="#" class="logo">Lethium<em>.</em></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#craft">Craft</a></li>
+        <li><a href="#voices">Voices</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#" class="nav-cta" onclick="trackWhatsApp('nav_cta')">Order Now</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Est. 2018 — Artisanal Formulations</span>
+        <h1>Where leather<br>meets <em>perfection</em>.</h1>
+        <p class="hero-lead">
+          Lethium crafts small-batch polishes for those who believe their finest possessions deserve nothing less than excellence.
+        </p>
+        <div class="btn-group">
+          <a href="#collection" class="btn btn-gold">Explore Collection</a>
+          <a href="#" class="btn btn-ghost" onclick="trackWhatsApp('hero_ghost')">Talk to Us</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="showcase">
+          <div class="showcase-orb">👞</div>
+          <div class="showcase-info">
+            <span class="eyebrow">Signature Series</span>
+            <h3>Noir Shoe Polish</h3>
+            <div class="price">$24</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Natural Beeswax</span><span>◆</span>
+      <span>Handcrafted in Small Batches</span><span>◆</span>
+      <span>Carnauba Wax</span><span>◆</span>
+      <span>No Harsh Chemicals</span><span>◆</span>
+      <span>Made for Connoisseurs</span><span>◆</span>
+      <span>Natural Beeswax</span><span>◆</span>
+      <span>Handcrafted in Small Batches</span><span>◆</span>
+      <span>Carnauba Wax</span><span>◆</span>
+      <span>No Harsh Chemicals</span><span>◆</span>
+      <span>Made for Connoisseurs</span><span>◆</span>
+    </div>
+  </div>
+
+  <!-- ===== COLLECTION ===== -->
+  <section id="collection">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">The Collection</span>
+        <h2>Four formulations.<br>One <span class="gold">standard</span>.</h2>
+        <p>Each product is the result of years of refinement — precision-formulated to deliver visible results from the first application.</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product reveal">
+          <div class="product-num">01 / 04</div>
+          <div class="product-icon">👞</div>
+          <h3>Shoe Polish</h3>
+          <p>Deep-penetrating wax formula that nourishes leather, restores colour, and creates a lasting mirror shine.</p>
+          <div class="product-price">$24</div>
+          <button class="product-order" onclick="trackWhatsApp('product_shoe_polish')">
+            Order via WhatsApp <span class="arrow">→</span>
+          </button>
+        </div>
+
+        <div class="product reveal">
+          <div class="product-num">02 / 04</div>
+          <div class="product-icon">🪑</div>
+          <h3>Furniture Polish</h3>
+          <p>Natural oils and beeswax blend that enhances wood grain, protects against UV, and eliminates fine scratches.</p>
+          <div class="product-price">$29</div>
+          <button class="product-order" onclick="trackWhatsApp('product_furniture_polish')">
+            Order via WhatsApp <span class="arrow">→</span>
+          </button>
+        </div>
+
+        <div class="product reveal">
+          <div class="product-num">03 / 04</div>
+          <div class="product-icon">🧴</div>
+          <h3>Leather Conditioner</h3>
+          <p>Restores suppleness to dry leather. Ideal for shoes, bags, sofas and car interiors. Absorbs cleanly.</p>
+          <div class="product-price">$19</div>
+          <button class="product-order" onclick="trackWhatsApp('product_leather_conditioner')">
+            Order via WhatsApp <span class="arrow">→</span>
+          </button>
+        </div>
+
+        <div class="product reveal">
+          <div class="product-num">04 / 04</div>
+          <div class="product-icon">✨</div>
+          <h3>Complete Care Kit</h3>
+          <p>The full range — shoe polish, furniture polish, conditioner, and premium microfiber cloths in a gift box.</p>
+          <div class="product-price">$59</div>
+          <button class="product-order" onclick="trackWhatsApp('product_kit')">
+            Order via WhatsApp <span class="arrow">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CRAFT / PHILOSOPHY ===== -->
+  <section id="craft" class="philosophy">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow" style="color:var(--gold-2)">The Craft</span>
+        <h2>Why discerning hands<br>choose <span class="gold">Lethium</span>.</h2>
+        <p>We believe care products should be as refined as the objects they protect.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature reveal">
+          <div class="feature-num">01</div>
+          <h3>Natural Ingredients</h3>
+          <p>Beeswax, carnauba and plant-based oils. No harsh chemicals. Safe for you and your home.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-num">02</div>
+          <h3>Artisan Quality</h3>
+          <p>Small-batch production ensures every bottle meets our exacting standards.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-num">03</div>
+          <h3>Visible Results</h3>
+          <p>Noticeable improvement in a single application. No endless buffing required.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-num">04</div>
+          <h3>Direct Support</h3>
+          <p>Questions or orders? Our team responds within minutes via WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="voices" class="testimonials">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Voices</span>
+        <h2>Words from our <span class="gold">clients</span>.</h2>
+        <p>Trusted by shoe collectors and furniture lovers alike.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial reveal">
+          <div class="stars">★★★★★</div>
+          <p>"I've tried every shoe polish on the market. Lethium is the only one that gives my Oxfords that glass-like shine without damaging the leather."</p>
+          <div class="author">Ahmed R.<span>Verified Buyer</span></div>
+        </div>
+        <div class="testimonial reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Used the furniture polish on my grandfather's walnut table. It brought back the depth and warmth I thought was lost forever."</p>
+          <div class="author">Sarah M.<span>Verified Buyer</span></div>
+        </div>
+        <div class="testimonial reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The complete kit is incredible value. The conditioner alone saved my leather sofa. Fast WhatsApp ordering too."</p>
+          <div class="author">James K.<span>Verified Buyer</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section id="contact" class="cta-section" style="padding:100px 0">
+    <div class="container">
+      <div class="cta-box reveal">
+        <span class="eyebrow" style="color:var(--gold-2)">Personal Service</span>
+        <h2>Ready to restore<br>your <em>finest</em> pieces?</h2>
+        <p>Message us on WhatsApp for personalised recommendations, bulk pricing, or immediate ordering.</p>
+        <button class="btn btn-gold" onclick="trackWhatsApp('cta_banner')">Chat on WhatsApp →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Lethium<em style="color:var(--gold);font-style:normal">.</em></h3>
+          <p>Premium care for leather and wood. Crafted with precision, delivered with care.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#craft">Craft</a></li>
+            <li><a href="#voices">Voices</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#" onclick="trackWhatsApp('footer_whatsapp')">WhatsApp</a></li>
+            <li><a href="mailto:hello@lethium.com">hello@lethium.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lethium Polish. All rights reserved.</span>
+        <span>Crafted with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <button class="whatsapp-float" onclick="trackWhatsApp('floating_button')" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </button>
+
+  <script>
+    // ===== CONFIG =====
+    const WHATSAPP_NUMBER = '923001234567';
+    const DEFAULT_MESSAGE = 'Hello Lethium Polish — I would like to know more about your products.';
+
+    // ===== WHATSAPP TRACKING =====
+    function trackWhatsApp(source){
+      const text = encodeURIComponent(DEFAULT_MESSAGE + '\n\nSource: ' + source);
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          event_category: 'engagement',
+          event_label: source,
+          value: 1
+        });
+      }
+      window.open(url, '_blank');
+    }
+
+    // ===== HEADER SCROLL =====
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ===== MOBILE MENU =====
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      mobileToggle.textContent = navLinks.classList.contains('open') ? '✕' : '☰';
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        mobileToggle.textContent = '☰';
+      });
+    });
+
+    // ===== SCROLL REVEAL =====
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('in'), i * 60);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    reveals.forEach(el => io.observe(el));
+
+    // ===== PRODUCT VIEW TRACKING =====
+    const productObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const name = entry.target.querySelector('h3')?.textContent || 'Unknown';
+          if (typeof gtag === 'function') {
+            gtag('event', 'product_view', {
+              event_category: 'ecommerce',
+              event_label: name,
+              items: [{ item_name: name, item_category: 'Polish Products' }]
+            });
+          }
+          productObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('.product').forEach(el => productObserver.observe(el));
+
+    // ===== SCROLL DEPTH =====
+    const depths = [25, 50, 75, 100];
+    const tracked = [];
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = Math.round((window.scrollY / h) * 100);
+      depths.forEach(d => {
+        if (pct >= d && !tracked.includes(d)) {
+          tracked.push(d);
+          if (typeof gtag === 'function') {
+            gtag('event', 'scroll_depth', {
+              event_category: 'engagement',
+              event_label: d + '%',
+              value: d
+            });
+          }
+        }
+      });
+    });
+
+    // ===== TIME ON PAGE =====
+    let t = 0;
+    setInterval(() => {
+      t += 15;
+      if ([30, 60, 120].includes(t) && typeof gtag === 'function') {
+        gtag('event', 'time_on_page', {
+          event_category: 'engagement',
+          event_label: t + 's',
+          value: t
+        });
+      }
+    }, 15000);
+
+    // ===== KEYWORD CONTEXT =====
+    if (typeof gtag === 'function') {
+      gtag('event', 'page_context', {
+        content_type: 'landing_page',
+        content_group: 'lethium_polish',
+        keywords: 'luxury shoe polish, premium furniture polish, leather care, wood polish, artisan shoe shine'
+      });
+    }
+
+    console.log('%c Lethium Polish ', 'background:#c8a54d;color:#0e0e0e;font-weight:bold;padding:6px 14px;border-radius:2px;font-size:13px;');
+  </script>
+</body>
+</html>
